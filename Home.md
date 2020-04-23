@@ -1,11 +1,17 @@
-Node.js
-**Definition**
- It is an open-source, cross-platform, JavaScript runtime environment build on chrome  that executes JavaScript code outside of a browser.
+GitHub
 
-What is Node.js?
+Step 1: To initialize a git repository in the root of the folder, run the git init command:
+        $ git init
 
-*  Node.js is an open source server environment
-*  Node.js is free,
-*  Node.js runs on various platforms (Windows, Linux, Unix, Mac OS X, etc.)
-*  Node.js uses JavaScript on the server
+Step 2: Add a new file to the repo
+       $ touch mnelson.txt
 
+Step 3: Add a file to the staging environment
+       $ git add <filename>
+
+Step 4 : Create a commit
+      $ git commit -m "This is my first commit!"
+
+Step 5: Create a new branch
+      $ git checkout -b <my branch name>
+       you can use the git branch command to confirm that your branch was created: $git branch
