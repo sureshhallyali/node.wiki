@@ -50,4 +50,19 @@ each on of those  commit has a unique  identifier for it   its  it like hashing
 
 README
 README is a speacial kind of file that goes in you'r repository that says like documentation
+
+
+"Branch"
+
+"pull request" PR
+
+"Merge"
+
+
+"resolve conflicts"
+
+pushing kind of being like sending something to somebody,
+pulling  something in form somebody
+
+pulling
  
