@@ -33,3 +33,21 @@ Create a new branch
 
 Linux command for copy file in current directory
 $ cp ~/Downloads/document.pdf .
+
+git is piece  of software 
+git is nothing but "version control". git it self its is application
+github is webserver where we can signup and have an a/c and do stuff, do git things, on server, on website.
+
+it keeps track of the entire history of things that you're working on the computer.
+
+**collabration**
+
+Repository "repo"
+It's repository of file, It can have multiple files associated with it.
+
+"commit"
+each on of those  commit has a unique  identifier for it   its  it like hashing  
+
+README
+README is a speacial kind of file that goes in you'r repository that says like documentation
+ 
